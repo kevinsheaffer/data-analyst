@@ -1,0 +1,5 @@
+library(tidyverse)
+glimpse(test)
+glimpse(train)
+titanicfull=full_join(train,test)
+glimpse(titanicfull)
